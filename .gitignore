@@ -1,0 +1,24 @@
+# generated/runtime artifacts
+*.log
+*.tmp
+*.bak
+*.swp
+*.db
+*.sqlite
+*.lance
+*.pyc
+__pycache__/
+
+# local runtime state
+logs/
+media/
+downloads/
+images/
+archive/
+backups/
+
+# local env
+.env
+.env.*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,31 @@
+source_task_id: "wm-2026-03-23-surrealdb-phase1"
+source_candidate: "candidate-2026-03-23-wm-2026-03-23-surrealdb-phase1.yaml"
+goal: "收紧 Working Memory 第一阶段，补齐归档规则、candidate 筛选规则，并完成首个真实闭环演示。"
+outcome: "success"
+summary: "本次任务建立并收紧了 Working Memory 第一阶段的完整人工闭环：从 current-task 到 archive，再到 candidate 筛选，并最终证明阶段 2 可以在不新增主系统的前提下，使用现有 LanceDB 承接高价值结论。"
+decisions:
+  - "阶段 1 只做人工归档与人工候选筛选，不做自动化"
+  - "archive 不直接等于 episode，必须经过 candidate 层筛选"
+  - "只有可复用文档、脚本、配置、方案才算高价值 artifacts"
+problems:
+  - "若没有 candidate 层，episode 很容易被低价值归档任务污染"
+  - "若没有归档后处理规则，current-task.yaml 会长期悬挂，导致执行态漂移"
+key_learnings:
+  - "Working Memory 适合作为运行时状态层，而不是长期记忆真相层"
+  - "规则必须通过真实任务演示闭环，才能验证是否真正可执行"
+  - "candidate 层应严格强调长期复用价值，而不是过程流水账"
+reusable_artifacts:
+  - ".working-memory/archive/ARCHIVE-RULES.md"
+  - ".working-memory/archive/EPISODE-CANDIDATE-RULES.md"
+  - "docs/working-memory-phase1-implementation-2026-03-23.md"
+  - "docs/working-memory-archive-to-episode-plan-2026-03-23.md"
+recommended_memory_writes:
+  decisions:
+    - "阶段 2 采用基于现有 LanceDB 的桥接增强路线，而不是引入另一套并行记忆系统"
+  facts:
+    - "Working Memory 适合作为运行时状态层，不应替代 MEMORY.md、memory/*.md 或每日整理结果"
+    - "archive 不直接等于 episode，必须先经过 candidate 层筛选"
+    - "candidate 层的作用是阻止低价值 archive 快照、日志型 artifacts 和一次性测试任务进入长期结构化记忆"
+  errors: []
+created_at: "2026-03-23T16:59:00+08:00"
+notes: "该 episode-like 摘要用于验证 candidate 样本如何被进一步收束为现有 LanceDB 可承接的稳定结论。"

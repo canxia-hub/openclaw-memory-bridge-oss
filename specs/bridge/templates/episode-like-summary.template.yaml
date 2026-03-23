@@ -1,0 +1,15 @@
+source_task_id: "wm-YYYY-MM-DD-topic"
+source_candidate: "candidate-YYYY-MM-DD-task_id.yaml"
+goal: ""
+outcome: ""
+summary: ""
+decisions: []
+problems: []
+key_learnings: []
+reusable_artifacts: []
+recommended_memory_writes:
+  decisions: []
+  facts: []
+  errors: []
+created_at: "2026-03-23T00:00:00+08:00"
+notes: ""

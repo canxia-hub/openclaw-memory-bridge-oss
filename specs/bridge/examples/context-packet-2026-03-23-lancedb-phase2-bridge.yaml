@@ -1,0 +1,19 @@
+query: "LanceDB context-aware retrieval candidate episode-like summary context packet 检索增强"
+task_goal: "启动记忆系统增强计划的第二阶段，在不引入另一套主系统的前提下，基于现有 LanceDB 体系吸收 Surreal 风格的 Working Memory / Candidate / 检索增强能力。"
+current_step: "设计基于现有系统的 context-aware retrieval 轻量方案"
+current_risks:
+  - "若设计过重，会重新滑向第二套系统"
+  - "若直接做自动注入，会破坏当前保守边界"
+relevant_episode_like:
+  - source: "episode-like-2026-03-23-wm-2026-03-23-surrealdb-phase1.yaml"
+    summary: "阶段 1 已证明 candidate 可以先被收束为 episode-like 摘要，再拆解为少量稳定 decision / facts 写入现有 LanceDB。"
+relevant_decisions:
+  - "阶段 2 采用基于现有 LanceDB 的桥接增强路线，而不是引入另一套并行记忆系统"
+  - "Working Memory / archive / candidate 保留在文件层，LanceDB 只承接高价值稳定结论"
+relevant_facts:
+  - "Working Memory 适合作为运行时状态层，不应替代 MEMORY.md、memory/*.md 或每日整理结果"
+  - "archive 不直接等于 episode，必须先经过 candidate 层筛选"
+  - "candidate 层的作用是阻止低价值 archive 快照、日志型 artifacts 和一次性测试任务进入长期结构化记忆"
+relevant_errors: []
+operator_notes: "本 context packet 用于验证如何把当前任务状态、episode-like 摘要和现有 LanceDB 检索结果组合成一个显式参考包，而不启用自动注入。"
+created_at: "2026-03-23T17:16:00+08:00"
